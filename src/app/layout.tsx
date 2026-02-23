@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import Container from "@/components/Container";
 import IntroGate from "@/components/IntroGate";
 import RouteGate from "@/components/RouteGate";
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           </Container>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
