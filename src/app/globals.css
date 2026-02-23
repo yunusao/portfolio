@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* New Background */
+  --brand-bg: #000000; /* Pacific Blue */
+
+  /* Optional darker layering tones */
+  --brand-surface: rgba(0, 0, 0, 0.35);
+  --brand-surface2: rgba(0, 0, 0, 0.25);
+
+  /* Text */
+  --brand-ink: #f1f7fa;
+  --brand-muted: rgba(241, 247, 250, 0.75);
+
+    /* Accent (your neon) */
+  --brand-cyan: #67e7fb;
+  --brand-cyan2: #38cbe6;
+  --brand-glow: rgba(103, 231, 251, 0.45);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--brand-bg);
+  color: var(--brand-ink);
+}
+
+::selection {
+  background: rgba(0, 0, 0, 0.2);
 }
