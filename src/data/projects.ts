@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind", "CloudFlare", "Supabase", "Vercel"],
     links: {
       live: "https://www.brotherhoodelite.ca/",
-      github: "https://github.com/yunusao/brotherhood-elite",
+      //github: "https://github.com/yunusao/brotherhood-elite",
     },
   },
   {
@@ -36,7 +36,7 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind", "CloudFlare", "Supabase", "Vercel"],
     links: {
       //live: "https://sunnahspot.netlify.app/",
-      github: "https://github.com/yunusao/sunnah-spot",
+      //github: "https://github.com/yunusao/sunnah-spot",
     },
   },
   {
@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind", "Supabase", "Vercel"],
     links: {
       live: "https://sds-website-five.vercel.app/",
-      github: "https://github.com/yunusao/sds-website",
+      //github: "https://github.com/yunusao/sds-website",
     },
   },
   {
