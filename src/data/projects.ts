@@ -32,10 +32,10 @@ export const PROJECTS: Project[] = [
     image: "/projects/sunnah-spot.png",
     tagline: "Modern sports academy site with a strong UX and scalable content sections.",
     year: "2026",
-    status: "In Progress",
-    stack: ["Next.js", "TypeScript", "Tailwind", "CloudFlare", "Supabase", "Vercel"],
+    status: "Completed",
+    stack: ["Next.js", "TypeScript", "Tailwind", "CloudFlare", "Vercel"],
     links: {
-      //live: "https://sunnahspot.netlify.app/",
+      live: "https://www.sunnahspot.com/",
       //github: "https://github.com/yunusao/sunnah-spot",
     },
   },
