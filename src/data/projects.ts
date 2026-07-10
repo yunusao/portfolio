@@ -45,25 +45,11 @@ export const PROJECTS: Project[] = [
     image: "/projects/sds.png",
     tagline: "Fan hub website with episodes, score tracking, and clean content navigation.",
     year: "2026",
-    status: "In Progress",
+    status: "Completed",
     stack: ["Next.js", "TypeScript", "Tailwind", "Supabase", "Vercel"],
     links: {
       live: "https://sds-website-five.vercel.app/",
       //github: "https://github.com/yunusao/sds-website",
     },
   },
-  {
-    slug: "peaky-barbers",
-    title: "Peaky Barbers Website",
-    image: "/projects/peakybarbers.png",
-    tagline: "Barbershop site with strong branding, mobile-first layout, and social integration.",
-    year: "2026",
-    status: "In Progress",
-    stack: ["Next.js", "TypeScript", "Tailwind"],
-    links: {
-      live: "",
-      github: "",
-    },
-  },
-  
 ];
